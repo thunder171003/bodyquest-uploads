@@ -28,5 +28,8 @@
   "status": "uploaded",
   "youtube_id": "xqXarTak4YQ",
   "uploaded_at": "2026-12-01T05:56:36+05:30",
-  "thumbnail_set": true
+  "thumbnail_set": true,
+  "instagram_status": "failed",
+  "instagram_error": "Zapier: Video is still processing. In Progress: Media is still being processed. (180) — 16 MB IG copy",
+  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-01-scroll-2am-ig.mp4"
 }
