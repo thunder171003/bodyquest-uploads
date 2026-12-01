@@ -29,7 +29,10 @@
   "youtube_id": "b4mVWENT6KI",
   "uploaded_at": "2026-11-30T05:55:20+05:30",
   "thumbnail_status": "accepted",
-  "instagram_status": "failed",
-  "instagram_error": "Zapier: Video is still processing. In Progress: Media is still being processed. (180) - not retried to avoid a duplicate",
-  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-11-30-flu-fever-ig.mp4"
+  "instagram_status": "posted",
+  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-11-30-flu-fever-ig.mp4",
+  "instagram_id": "18132147808928336",
+  "instagram_permalink": "https://www.instagram.com/reel/DgaTP1iyuGF/",
+  "instagram_posted_at": "2026-12-01T21:05:59+05:30",
+  "instagram_note": "catch-up post on 2026-12-01 (two-step API)"
 }

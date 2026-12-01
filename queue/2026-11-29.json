@@ -29,7 +29,10 @@
   "youtube_id": "_X4v43DEd_k",
   "uploaded_at": "2026-11-29T05:55:16+05:30",
   "thumbnail_status": "accepted",
-  "instagram_status": "failed",
-  "instagram_error": "Zapier: Video is still processing. In Progress: Media is still being processed. (180) — not retried to avoid a duplicate",
-  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-11-29-carrot-tan-ig.mp4"
+  "instagram_status": "posted",
+  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-11-29-carrot-tan-ig.mp4",
+  "instagram_id": "18107495318017032",
+  "instagram_permalink": "https://www.instagram.com/reel/DgaSY53KIXU/",
+  "instagram_posted_at": "2026-12-01T20:57:31+05:30",
+  "instagram_note": "catch-up post on 2026-12-01 (two-step API)"
 }
