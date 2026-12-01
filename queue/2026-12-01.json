@@ -29,7 +29,10 @@
   "youtube_id": "xqXarTak4YQ",
   "uploaded_at": "2026-12-01T05:56:36+05:30",
   "thumbnail_set": true,
-  "instagram_status": "failed",
-  "instagram_error": "Zapier: Video is still processing. In Progress: Media is still being processed. (180) — 16 MB IG copy",
-  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-01-scroll-2am-ig.mp4"
+  "instagram_status": "posted",
+  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-01-scroll-2am-ig.mp4",
+  "instagram_id": "18141648118645499",
+  "instagram_permalink": "https://www.instagram.com/reel/DgaOXcKgNxq/",
+  "instagram_posted_at": "2026-12-01T20:21:05+05:30",
+  "instagram_method": "graph-api two-step (container 17877736593663340)"
 }
