@@ -1,0 +1,28 @@
+{
+  "upload_date": "2026-12-20",
+  "short_name": "mri-magnet",
+  "video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-20-mri-magnet.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/thumbs/2026-12-20-mri-magnet.jpg",
+  "cover_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/thumbs/2026-12-20-mri-magnet-cover.jpg",
+  "title": "Inside an MRI, Your Body Becomes a Radio Station 📡 #shorts",
+  "description": "What actually happens to your body when you slide into an MRI? The magnet is about 60,000 times stronger than Earth's field, and the hydrogen in your body starts acting like millions of tiny compass needles.\nThen radio waves knock them over, and the faint signal they send back becomes your scan. No radiation involved.\n\nWould you ever get a full-body scan just out of curiosity? Tell us in the comments 👇\n\nFollow @BodyQuest3D.official for a new body fact every day\n\nSources:\n- Frontiers for Young Minds, \"How does MRI work?\" (2019) – kids.frontiersin.org/articles/10.3389/frym.2019.00023\n- Cleveland Clinic, \"Magnetic Resonance Imaging (MRI)\" – my.clevelandclinic.org/health/diagnostics/4876-magnetic-resonance-imaging-mri\n- Motovilova & Winkler, Frontiers in Physics 2022, MRI gradient coil noise (PMC9733908)\n- ABC7 News, \"Whole-body MRI screenings gain popularity despite concerns from medical experts\" (Jul 2026)\n\n#fullbodyscan #MRI #humanbody #science #didyouknow #shorts",
+  "tags": [
+    "MRI",
+    "full body scan",
+    "human body",
+    "how MRI works",
+    "science facts",
+    "body facts",
+    "BodyQuest 3D"
+  ],
+  "category_id": "27",
+  "privacy_status": "public",
+  "privacy_reason": "all checks passed (1080x1920, 48.5 s, render guard clean, QA clean)",
+  "made_for_kids": false,
+  "title_options": [
+    "MRI = 60,000x Earth's Magnet. Here's What It Does 🧲 #shorts",
+    "Full-Body Scan Trend: What It Does to Your Atoms ⚛️ #shorts"
+  ],
+  "glitch_check": "clean (8 half-drawn frames re-rendered)",
+  "status": "queued"
+}
