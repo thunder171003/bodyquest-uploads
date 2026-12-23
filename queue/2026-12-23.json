@@ -26,5 +26,10 @@
  "glitch_check": "clean",
  "status": "failed",
  "error": "Zapier upload_video call returned 429 (Too Many Requests) at 05:59 IST; not retried per no-duplicate rule - check YouTube Studio whether it went up",
- "instagram_container_id": "17883411675663340"
+ "instagram_container_id": "17883411675663340",
+ "instagram_status": "posted",
+ "instagram_id": "18255726946311989",
+ "instagram_permalink": "https://www.instagram.com/reel/DhRV9t5he7E/",
+ "instagram_posted_at": "2026-12-23T06:01:04+05:30",
+ "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-23-poinsettia-myth-ig.mp4"
 }
