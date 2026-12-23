@@ -24,5 +24,6 @@
   "Those Red Poinsettia Petals Are Actually Leaves 🎄 #shorts"
  ],
  "glitch_check": "clean",
- "status": "queued"
+ "status": "failed",
+ "error": "Zapier upload_video call returned 429 (Too Many Requests) at 05:59 IST; not retried per no-duplicate rule - check YouTube Studio whether it went up"
 }
