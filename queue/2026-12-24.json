@@ -24,5 +24,6 @@
     "Christmas Eve Flips Your Heart's Clock ⏰ #shorts"
   ],
   "glitch_check": "clean (15 half-drawn frames re-rendered by repair_video.py)",
-  "status": "queued"
+  "status": "failed",
+  "error": "Zapier YouTube upload_video returned 429 (Too Many Requests) at 2026-12-24T05:56+05:30; not retried (duplicate risk)"
 }
