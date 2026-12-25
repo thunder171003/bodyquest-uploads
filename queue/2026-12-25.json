@@ -25,5 +25,6 @@
   "Snowflake on Your Tongue? Wait 2 Hours First ❄️ #shorts"
  ],
  "glitch_check": "clean",
- "status": "queued"
+ "status": "failed",
+ "error": "Zapier YouTube upload_video returned 429 (Too Many Requests) at 2026-12-25T05:57+05:30; not retried (duplicate risk) - check YouTube Studio"
 }
