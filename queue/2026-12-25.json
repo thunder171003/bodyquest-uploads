@@ -27,5 +27,10 @@
  "glitch_check": "clean",
  "status": "failed",
  "error": "Zapier YouTube upload_video returned 429 (Too Many Requests) at 2026-12-25T05:57+05:30; not retried (duplicate risk) - check YouTube Studio",
- "instagram_container_id": "17883808713663340"
+ "instagram_container_id": "17883808713663340",
+ "instagram_status": "posted",
+ "instagram_id": "18184319194397381",
+ "instagram_permalink": "https://www.instagram.com/reel/DhWfQdhIFuU/",
+ "instagram_posted_at": "2026-12-25T05:58:08+05:30",
+ "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-25-snow-tongue-ig.mp4"
 }
