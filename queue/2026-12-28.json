@@ -24,5 +24,8 @@
     "Lactic Acid Is Gone in 1 Hour. So Why Day 2? 🏋️ #shorts"
   ],
   "glitch_check": "clean (12 frames re-rendered)",
-  "status": "queued"
+  "status": "failed",
+  "error": "('The server returned 429 (Too Many Requests)', 60) — Zapier YouTube upload_video, video given as Google Drive copy",
+  "drive_video_id": "1o1s_s_ny00MKX0L46AV6SHUXpqAASH_6",
+  "youtube_attempted_at": "2026-12-28T05:56:00+05:30"
 }
