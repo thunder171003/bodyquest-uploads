@@ -24,5 +24,8 @@
     "7 AM, Blood Alcohol 0.00%: Then It Begins 😵 #shorts"
   ],
   "glitch_check": "clean (7 frames re-rendered)",
-  "status": "queued"
+  "status": "failed",
+  "error": "('The server returned 429 (Too Many Requests)', 60) — Zapier YouTube upload_video, from Google Drive copy",
+  "drive_video_id": "1pVZ1kwsqiB-zu5mcH2wolq5b7ygySTHK",
+  "failed_at": "2026-12-29T05:55:00+05:30"
 }
