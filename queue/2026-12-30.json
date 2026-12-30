@@ -28,5 +28,10 @@
   "error": "Zapier YouTube upload_video returned \"File Lookup Error\" (video given as Google Drive hydrate URL); not retried to avoid duplicates",
   "drive_video_id": "1cyegdNmorXgwsDsxhVKsbHNxg9g49mZd",
   "drive_thumb_id": "1z1X2yFfr7qp-czagxu7c2dc24ZxTKAwe",
-  "instagram_container_id": "17884856880663340"
+  "instagram_container_id": "17884856880663340",
+  "instagram_status": "posted",
+  "instagram_id": "18085225784398050",
+  "instagram_permalink": "https://www.instagram.com/reel/DhjXOu3Txvp/",
+  "instagram_posted_at": "2026-12-30T05:58:24+05:30",
+  "instagram_video_url": "https://raw.githubusercontent.com/thunder171003/bodyquest-uploads/main/videos/2026-12-30-polar-plunge-ig.mp4"
 }
