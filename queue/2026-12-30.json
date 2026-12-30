@@ -24,5 +24,8 @@
     "6 Cold Dips Later, Your Body Stops Panicking 🧊 #shorts"
   ],
   "glitch_check": "clean",
-  "status": "queued"
+  "status": "failed",
+  "error": "Zapier YouTube upload_video returned \"File Lookup Error\" (video given as Google Drive hydrate URL); not retried to avoid duplicates",
+  "drive_video_id": "1cyegdNmorXgwsDsxhVKsbHNxg9g49mZd",
+  "drive_thumb_id": "1z1X2yFfr7qp-czagxu7c2dc24ZxTKAwe"
 }
